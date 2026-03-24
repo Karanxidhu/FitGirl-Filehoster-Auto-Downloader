@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Auto Download Tabs",
+  "name": "FitGirl Filehoster Auto-Downloader",
   "version": "1.1.0",
   "description": "Automate clicking download buttons across multiple tabs with start/pause control.",
   "permissions": [

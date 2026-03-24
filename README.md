@@ -1,4 +1,4 @@
-# Auto Download Helper Extension
+# FitGirl Filehoster Auto-Downloader
 
 A Chrome/Edge browser extension that automates the tedious process of downloading multi-part files from file hosting sites like "fucking fast filehoster" (often used on game repack sites like FitGirl).
 
